@@ -1,49 +1,65 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
   <defs>
-    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#eef9e8"/>
-      <stop offset="0.45" stop-color="#c4e8b8"/>
-      <stop offset="1" stop-color="#7fb069"/>
+    <linearGradient id="silk" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3e9d2"/>
+      <stop offset="0.4" stop-color="#e6ecd8"/>
+      <stop offset="1" stop-color="#bcd6c4"/>
     </linearGradient>
-    <linearGradient id="far" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#7fbfa0"/>
-      <stop offset="1" stop-color="#4e9775"/>
+    <linearGradient id="farBlue" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5b8fa8"/>
+      <stop offset="1" stop-color="#2e6b7a"/>
     </linearGradient>
-    <linearGradient id="mid" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#3d8b64"/>
-      <stop offset="1" stop-color="#256b4a"/>
+    <linearGradient id="midGreen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3fa37c"/>
+      <stop offset="0.6" stop-color="#1f7a5c"/>
+      <stop offset="1" stop-color="#14532d"/>
     </linearGradient>
-    <linearGradient id="near" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#386641"/>
-      <stop offset="1" stop-color="#1b4332"/>
+    <linearGradient id="nearGreen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1b6b4a"/>
+      <stop offset="1" stop-color="#0a3524"/>
+    </linearGradient>
+    <linearGradient id="river" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#a8cfc0"/>
+      <stop offset="0.5" stop-color="#d9ecd9"/>
+      <stop offset="1" stop-color="#8fbfae"/>
     </linearGradient>
   </defs>
-  <rect width="1920" height="1080" fill="url(#sky)"/>
-  <circle cx="1520" cy="220" r="90" fill="#fff7d6" opacity="0.9"/>
-  <circle cx="1520" cy="220" r="150" fill="#fff7d6" opacity="0.25"/>
-  <!-- far mountains -->
-  <path fill="url(#far)" opacity="0.75" d="M0,620 L240,400 L420,540 L640,330 L860,540 L1080,380 L1300,560 L1520,360 L1740,540 L1920,430 L1920,1080 L0,1080 Z"/>
-  <!-- mist -->
-  <ellipse cx="480" cy="620" rx="620" ry="46" fill="#ffffff" opacity="0.35"/>
-  <ellipse cx="1450" cy="660" rx="700" ry="52" fill="#ffffff" opacity="0.28"/>
-  <!-- mid mountains -->
-  <path fill="url(#mid)" opacity="0.92" d="M0,760 L300,520 L520,680 L820,450 L1120,700 L1400,500 L1660,690 L1920,560 L1920,1080 L0,1080 Z"/>
-  <ellipse cx="960" cy="760" rx="820" ry="44" fill="#ffffff" opacity="0.22"/>
-  <!-- near mountains -->
-  <path fill="url(#near)" d="M0,920 L260,700 L480,840 L760,640 L1040,860 L1320,680 L1580,850 L1920,720 L1920,1080 L0,1080 Z"/>
-  <!-- pine silhouettes -->
-  <g fill="#0b2f20">
-    <path d="M180,980 l26,-90 26,90 h-16 l20,60 h-60 l20,-60 z"/>
-    <path d="M280,1010 l20,-70 20,70 h-12 l16,48 h-48 l16,-48 z"/>
-    <path d="M1640,990 l26,-90 26,90 h-16 l20,60 h-60 l20,-60 z"/>
-    <path d="M1750,1020 l20,-70 20,70 h-12 l16,48 h-48 l16,-48 z"/>
-    <path d="M90,1030 l18,-62 18,62 h-11 l14,42 h-42 l14,-42 z"/>
-    <path d="M1830,1040 l18,-62 18,62 h-11 l14,42 h-42 l14,-42 z"/>
+  <rect width="1920" height="1080" fill="url(#silk)"/>
+  <circle cx="1580" cy="190" r="62" fill="#c0392b" opacity="0.85"/>
+  <path fill="url(#farBlue)" opacity="0.8" d="M0,560 L180,360 L300,470 L470,300 L620,470 L790,330 L950,500 L1130,340 L1290,490 L1470,320 L1630,480 L1790,380 L1920,470 L1920,1080 L0,1080 Z"/>
+  <path fill="none" stroke="#d4af37" stroke-width="3" opacity="0.55" d="M0,560 L180,360 L300,470 L470,300 L620,470 L790,330 L950,500 L1130,340 L1290,490 L1470,320 L1630,480 L1790,380 L1920,470"/>
+  <g fill="#ffffff" opacity="0.5">
+    <ellipse cx="420" cy="540" rx="520" ry="34"/>
+    <ellipse cx="1380" cy="580" rx="620" ry="38"/>
   </g>
-  <!-- birds -->
-  <g stroke="#386641" stroke-width="5" fill="none" stroke-linecap="round" opacity="0.7">
-    <path d="M420,240 q18,-16 36,0 q18,-16 36,0"/>
-    <path d="M560,300 q14,-12 28,0 q14,-12 28,0"/>
-    <path d="M1180,200 q14,-12 28,0 q14,-12 28,0"/>
+  <path fill="url(#midGreen)" d="M0,740 L260,470 L430,620 L680,400 L900,640 L1120,450 L1340,650 L1560,470 L1760,630 L1920,540 L1920,1080 L0,1080 Z"/>
+  <path fill="none" stroke="#e8c766" stroke-width="4" opacity="0.8" d="M0,740 L260,470 L430,620 L680,400 L900,640 L1120,450 L1340,650 L1560,470 L1760,630 L1920,540"/>
+  <g fill="none" stroke="#e8c766" stroke-width="2" opacity="0.35">
+    <path d="M260,470 L300,620 M680,400 L720,600 M1120,450 L1160,620 M1560,470 L1600,610"/>
+    <path d="M180,600 L340,600 M560,560 L800,560 M1000,580 L1240,580 M1440,580 L1680,580"/>
+  </g>
+  <g fill="#ffffff" opacity="0.35">
+    <ellipse cx="700" cy="720" rx="700" ry="36"/>
+    <ellipse cx="1600" cy="750" rx="560" ry="32"/>
+  </g>
+  <path fill="url(#river)" opacity="0.9" d="M0,900 C400,850 700,940 1050,895 C1400,850 1650,920 1920,880 L1920,1080 L0,1080 Z"/>
+  <path fill="url(#nearGreen)" d="M0,980 L240,760 L430,900 L700,720 L960,920 L1230,760 L1480,910 L1720,790 L1920,880 L1920,1080 L0,1080 Z"/>
+  <path fill="none" stroke="#d4af37" stroke-width="3" opacity="0.6" d="M0,980 L240,760 L430,900 L700,720 L960,920 L1230,760 L1480,910 L1720,790 L1920,880"/>
+  <g fill="#0a3524">
+    <path d="M1330,742 l60,-34 60,34 -14,0 0,10 -92,0 0,-10 z"/>
+    <rect x="1352" y="756" width="8" height="42"/>
+    <rect x="1420" y="756" width="8" height="42"/>
+    <rect x="1344" y="796" width="92" height="8"/>
+  </g>
+  <g fill="#07271a">
+    <path d="M170,1010 l26,-95 26,95 h-16 l20,62 h-60 l20,-62 z"/>
+    <path d="M1660,1020 l26,-95 26,95 h-16 l20,62 h-60 l20,-62 z"/>
+    <path d="M90,1040 l18,-64 18,64 h-11 l14,42 h-42 l14,-42 z"/>
+    <path d="M1800,1050 l18,-64 18,64 h-11 l14,42 h-42 l14,-42 z"/>
+  </g>
+  <g stroke="#14532d" stroke-width="5" fill="none" stroke-linecap="round" opacity="0.75">
+    <path d="M380,220 q18,-16 36,0 q18,-16 36,0"/>
+    <path d="M520,280 q14,-12 28,0 q14,-12 28,0"/>
+    <path d="M1120,180 q14,-12 28,0 q14,-12 28,0"/>
   </g>
 </svg>
