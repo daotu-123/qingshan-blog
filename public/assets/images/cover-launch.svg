@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#cdeede"/>
+      <stop offset="0.45" stop-color="#7fc8a9"/>
+      <stop offset="1" stop-color="#2f7d5c"/>
+    </linearGradient>
+    <linearGradient id="far" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7fbfa0"/>
+      <stop offset="1" stop-color="#4e9775"/>
+    </linearGradient>
+    <linearGradient id="mid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3d8b64"/>
+      <stop offset="1" stop-color="#256b4a"/>
+    </linearGradient>
+    <linearGradient id="near" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1e5c3e"/>
+      <stop offset="1" stop-color="#0f3d29"/>
+    </linearGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#sky)"/>
+  <circle cx="1520" cy="220" r="90" fill="#ffe9b8" opacity="0.9"/>
+  <circle cx="1520" cy="220" r="150" fill="#ffe9b8" opacity="0.25"/>
+  <!-- far mountains -->
+  <path fill="url(#far)" opacity="0.75" d="M0,620 L240,400 L420,540 L640,330 L860,540 L1080,380 L1300,560 L1520,360 L1740,540 L1920,430 L1920,1080 L0,1080 Z"/>
+  <!-- mist -->
+  <ellipse cx="480" cy="620" rx="620" ry="46" fill="#ffffff" opacity="0.35"/>
+  <ellipse cx="1450" cy="660" rx="700" ry="52" fill="#ffffff" opacity="0.28"/>
+  <!-- mid mountains -->
+  <path fill="url(#mid)" opacity="0.92" d="M0,760 L300,520 L520,680 L820,450 L1120,700 L1400,500 L1660,690 L1920,560 L1920,1080 L0,1080 Z"/>
+  <ellipse cx="960" cy="760" rx="820" ry="44" fill="#ffffff" opacity="0.22"/>
+  <!-- near mountains -->
+  <path fill="url(#near)" d="M0,920 L260,700 L480,840 L760,640 L1040,860 L1320,680 L1580,850 L1920,720 L1920,1080 L0,1080 Z"/>
+  <!-- pine silhouettes -->
+  <g fill="#0b2f20">
+    <path d="M180,980 l26,-90 26,90 h-16 l20,60 h-60 l20,-60 z"/>
+    <path d="M280,1010 l20,-70 20,70 h-12 l16,48 h-48 l16,-48 z"/>
+    <path d="M1640,990 l26,-90 26,90 h-16 l20,60 h-60 l20,-60 z"/>
+    <path d="M1750,1020 l20,-70 20,70 h-12 l16,48 h-48 l16,-48 z"/>
+    <path d="M90,1030 l18,-62 18,62 h-11 l14,42 h-42 l14,-42 z"/>
+    <path d="M1830,1040 l18,-62 18,62 h-11 l14,42 h-42 l14,-42 z"/>
+  </g>
+  <!-- birds -->
+  <g stroke="#1e5c3e" stroke-width="5" fill="none" stroke-linecap="round" opacity="0.7">
+    <path d="M420,240 q18,-16 36,0 q18,-16 36,0"/>
+    <path d="M560,300 q14,-12 28,0 q14,-12 28,0"/>
+    <path d="M1180,200 q14,-12 28,0 q14,-12 28,0"/>
+  </g>
+</svg>
