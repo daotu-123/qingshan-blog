@@ -48,7 +48,7 @@ export const siteConfig: SiteConfig = {
 	subtitle: "机械工程 × AI 工具折腾记录",
 
 	// 站点 URL
-	site_url: "https://my-blog-4ux.pages.dev",
+	site_url: "https://qingshan-blog.pages.dev",
 
 	// 站点描述
 	description: "机械工程 × AI 工具折腾记录，也写写日常观察与踩坑笔记。",
