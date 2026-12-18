@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1B4332">
+  <meta name="description" content="机械工程作品集（公开演示版），记录机械结构模型、机器人机构与交互式暗室 CAD 工作室。">
+  <title>青山札记 · 机械工程作品集（演示版）</title>
+  <link rel="icon" href="/favicon/qingshan.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="青山札记 · 机械工程作品集（演示版）">
+  <meta property="og:description" content="机械结构模型、机器人机构与交互式暗室 CAD 工作室。">
+  <link rel="stylesheet" href="/portfolio/styles.css?v=qingshan-1">
+  <script is:inline src="/portfolio/script.js" defer></script>
+</head>
+<body class="home-page">
+  <a class="skip-link" href="#main-content">跳到主要内容</a>
+
+  <header class="site-head">
+    <div class="head-inner">
+      <a class="brand" href="#top" aria-label="回到作品集首页">
+        <span class="brand-mark" aria-hidden="true">机</span>
+        <span>机械工程作品集</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="打开导航">
+        <span></span><span></span>
+      </button>
+      <nav id="main-nav" class="main-nav" aria-label="主导航">
+        <a href="#projects">作品</a>
+        <a href="#studio">视图演示</a>
+        <a href="#approach">设计方法</a>
+        <a href="/">返回青山札记</a>
+      </nav>
+      <span class="head-divider" aria-hidden="true"></span>
+      <a class="head-cta" href="/portfolio/studio/">进入工作室 <span aria-hidden="true">→</span></a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero: 100svh White-Feathered Editorial Hero + Interactive Skill Marquee -->
+    <section id="top" class="hero" aria-labelledby="hero-title">
+      <div class="hero-media" aria-hidden="true">
+        <img src="/portfolio/assets/workstag02.png" alt="" fetchpriority="high">
+      </div>
+      <div class="hero-shade" aria-hidden="true"></div>
+
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="hero-eyebrow">
+            <span class="hero-rule" aria-hidden="true"></span>
+            <span>机械设计制造及其自动化</span>
+            <span class="hero-eyebrow-sep" aria-hidden="true">/</span>
+            <span>公开演示版</span>
+          </p>
+          <h1 id="hero-title" class="hero-name">
+            <span>机械作品集</span><span class="hero-period" aria-hidden="true">.</span>
+          </h1>
+          <div class="hero-imprint">
+            <strong>机械结构与机构设计</strong>
+            <span>三维建模 / 装配校核 / 工程制图</span>
+          </div>
+          <p class="hero-tagline">切换总装和内部视图，看看齿轮箱怎样带动六条腿，连杆又如何连接机身。</p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">浏览作品 <span aria-hidden="true">↓</span></a>
+            <a class="btn btn-outline" href="/portfolio/studio/">进入模型工作室 <span aria-hidden="true">→</span></a>
+          </div>
+
+          <div class="hero-sublinks">
+            <a class="text-underline" href="/portfolio/project/?project=stag">
+              代表模型：<span>独角仙机器人</span> <span aria-hidden="true">↗</span>
+            </a>
+            <a class="text-underline" href="/portfolio/project/?project=referenceWormReducer">
+              查看蜗轮减速器爆炸图 <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <a class="hero-photo-tag" href="/portfolio/studio/?exhibit=stag">
+        <span>FIG 00 · 内部齿轮传动</span>
+        <span aria-hidden="true">↗</span>
+      </a>
+
+      <div class="hero-skill-strip" role="region" aria-label="软件与专业能力">
+        <div class="hero-skill-viewport">
+          <div class="hero-skill-track">
+            <button class="skill-item" type="button" data-skill-category="3D CAD / ASSEMBLY" data-skill-detail="主力三维建模与装配工具，用于独角仙 55 零件双齿轮箱机构还原及多零件子装配管理。">SolidWorks</button><i class="skill-sep" aria-hidden="true">·</i>
+            <button class="skill-item" type="button" data-skill-category="3D CAD" data-skill-detail="参数化零件建模与多零件装配训练，熟悉特征树管理与装配约束规范。">Creo</button><i class="skill-sep" aria-hidden="true">·</i>
+            <button class="skill-item" type="button" data-skill-category="3D CAD / SURFACE" data-skill-detail="掌握实体与基础曲面建模流程，适配多平台 CAD 协作需求。">CATIA</button><i class="skill-sep" aria-hidden="true">·</i>
+            <button class="skill-item" type="button" data-skill-category="CAD / CAM" data-skill-detail="熟悉零件建模与加工工艺衔接，辅助评估可制造性与装配空间。">UG / NX</button><i class="skill-sep" aria-hidden="true">·</i>
+            <button class="skill-item" type="button" data-skill-category="2D DRAFTING" data-skill-detail="用于总装图、部件图、剖视图与尺寸公差标注，输出规范机械制图。">AutoCAD</button><i class="skill-sep" aria-hidden="true">·</i>
+            <button class="skill-item" type="button" data-skill-category="2D DRAFTING" data-skill-detail="国产二维制图与竞赛出图环境，支持国标图框与明细表输出。">中望 CAD</button><i class="skill-sep" aria-hidden="true">·</i>
+            <button class="skill-item" type="button" data-skill-category="VISUALIZATION" data-skill-detail="负责三维渲染与运动演示动画，清晰传达机构动作与装配层次。">KeyShot</button><i class="skill-sep" aria-hidden="true">·</i>
+            <button class="skill-item" type="button" data-skill-category="CONTROL &amp; FIELD" data-skill-detail="了解嵌入式动作时序控制与产线 PLC 程序调试，配合机电一体化现场排障。">STM32 / PLC</button><i class="skill-sep" aria-hidden="true">·</i>
+            <button class="skill-item" type="button" data-skill-category="FUNDAMENTALS" data-skill-detail="应用于齿轮传动、多足连杆与推送机构的自由度分析与干涉校核。">机械原理</button><i class="skill-sep" aria-hidden="true">·</i>
+            <button class="skill-item" type="button" data-skill-category="GD&T / FITS" data-skill-detail="结合轴孔配合与装配可达性核对关键零件工程图尺寸链。">公差配合</button><i class="skill-sep" aria-hidden="true">·</i>
+
+            <!-- Duplicate sequence for seamless marquee loop -->
+            <button class="skill-item" type="button" tabindex="-1" aria-hidden="true" data-skill-category="3D CAD / ASSEMBLY" data-skill-detail="主力三维建模与装配工具，用于独角仙 55 零件双齿轮箱机构还原及多零件子装配管理。">SolidWorks</button><i class="skill-sep" aria-hidden="true">·</i>
+            <button class="skill-item" type="button" tabindex="-1" aria-hidden="true" data-skill-category="3D CAD" data-skill-detail="参数化零件建模与多零件装配训练，熟悉特征树管理与装配约束规范。">Creo</button><i class="skill-sep" aria-hidden="true">·</i>
+            <button class="skill-item" type="button" tabindex="-1" aria-hidden="true" data-skill-category="3D CAD / SURFACE" data-skill-detail="掌握实体与基础曲面建模流程，适配多平台 CAD 协作需求。">CATIA</button><i class="skill-sep" aria-hidden="true">·</i>
+            <button class="skill-item" type="button" tabindex="-1" aria-hidden="true" data-skill-category="CAD / CAM" data-skill-detail="熟悉零件建模与加工工艺衔接，辅助评估可制造性与装配空间。">UG / NX</button><i class="skill-sep" aria-hidden="true">·</i>
+            <button class="skill-item" type="button" tabindex="-1" aria-hidden="true" data-skill-category="2D DRAFTING" data-skill-detail="用于总装图、部件图、剖视图与尺寸公差标注，输出规范机械制图。">AutoCAD</button><i class="skill-sep" aria-hidden="true">·</i>
+            <button class="skill-item" type="button" tabindex="-1" aria-hidden="true" data-skill-category="2D DRAFTING" data-skill-detail="国产二维制图与竞赛出图环境，支持国标图框与明细表输出。">中望 CAD</button><i class="skill-sep" aria-hidden="true">·</i>
+            <button class="skill-item" type="button" tabindex="-1" aria-hidden="true" data-skill-category="VISUALIZATION" data-skill-detail="负责三维渲染与运动演示动画，清晰传达机构动作与装配层次。">KeyShot</button><i class="skill-sep" aria-hidden="true">·</i>
+            <button class="skill-item" type="button" tabindex="-1" aria-hidden="true" data-skill-category="CONTROL &amp; FIELD" data-skill-detail="了解嵌入式动作时序控制与产线 PLC 程序调试，配合机电一体化现场排障。">STM32 / PLC</button><i class="skill-sep" aria-hidden="true">·</i>
+            <button class="skill-item" type="button" tabindex="-1" aria-hidden="true" data-skill-category="FUNDAMENTALS" data-skill-detail="应用于齿轮传动、多足连杆与推送机构的自由度分析与干涉校核。">机械原理</button><i class="skill-sep" aria-hidden="true">·</i>
+            <button class="skill-item" type="button" tabindex="-1" aria-hidden="true" data-skill-category="GD&T / FITS" data-skill-detail="结合轴孔配合与装配可达性核对关键零件工程图尺寸链。">公差配合</button><i class="skill-sep" aria-hidden="true">·</i>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div id="skill-detail-card" class="skill-detail-card" aria-hidden="true">
+      <p class="skill-detail-kicker"></p>
+      <p class="skill-detail-title"></p>
+      <p class="skill-detail-desc"></p>
+    </div>
+
+    <!-- Section 01: Selected Work & Reference Archive -->
+    <section id="projects" class="section-band" aria-labelledby="projects-title">
+      <div class="wrap">
+        <div class="kw-opener">
+          <div class="kw-opener-left">
+            <span class="kw-index">01</span>
+            <span class="kw-label">作品与模型目录</span>
+          </div>
+          <span id="work-count" class="kw-aside" aria-live="polite">显示 5 / 5 件作品</span>
+        </div>
+
+        <div class="section-header-split">
+          <h2 id="projects-title" class="section-h2">从图纸<br>走到结构。</h2>
+          <p class="section-lead">从机器人的连杆到减速器的轴系，选一个模型，看看零件怎样装在一起。每件作品的详情页都附有图纸或模型来源说明。</p>
+        </div>
+
+        <div class="archive-tools">
+          <div class="filter-list" role="group" aria-label="按作品类别筛选，同一作品可属于多个类别">
+            <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">全部 <span class="filter-count">5</span></button>
+            <button class="filter-button" type="button" data-filter="robot" aria-pressed="false">机器人机构 <span class="filter-count">2</span></button>
+            <button class="filter-button" type="button" data-filter="gear" aria-pressed="false">齿轮传动 <span class="filter-count">2</span></button>
+            <button class="filter-button" type="button" data-filter="pump" aria-pressed="false">泵类结构 <span class="filter-count">2</span></button>
+          </div>
+          <label class="search-field" for="work-search">
+            <span aria-hidden="true">⌕</span>
+            <span class="visually-hidden">搜索作品</span>
+            <input id="work-search" type="search" placeholder="搜索作品、机构或关键词" autocomplete="off">
+          </label>
+        </div>
+
+        <div class="project-grid">
+          <!-- 01 Competition Pump -->
+          <a class="project-card" href="/portfolio/project/?project=pump" data-work-card data-tags="pump" data-search="泵体 泵体结构模型 机械结构 高教杯 竞赛 第六届 外形 接口 杠杆">
+            <div class="project-media">
+              <img class="media-primary" src="/portfolio/assets/workpump.png" alt="泵体结构三维模型，含主体外形、接口与杠杆手柄" loading="lazy">
+              <span class="media-badge media-badge-rest">第六届高教杯</span>
+            </div>
+            <div class="project-head">
+              <span class="project-num">01</span>
+              <h3 class="project-title"><span>泵体结构模型</span></h3>
+            </div>
+            <div class="project-meta"><span>第六届高教杯参赛</span><i>/</i><span>二维读图与三维装配</span></div>
+            <p class="project-desc">按赛题工程图完成泵体外壳、端盖、管路接口与操作杠杆的零件建模及整机装配配合。</p>
+            <div class="project-foot">
+              <span class="kw-tag">完成 1 套完整三维装配模型</span>
+              <span class="project-arrow" aria-hidden="true">↗</span>
+            </div>
+          </a>
+
+          <!-- 02 Stag Beetle Robot -->
+          <a class="project-card" href="/portfolio/project/?project=stag" data-work-card data-tags="robot gear" data-search="独角仙机器人 机器人机构 总装 齿轮 多足机构 三维建模 55 零件 6 工程图">
+            <div class="project-media has-alt">
+              <img class="media-primary" src="/portfolio/assets/workstag01.png" alt="独角仙机器人总装模型正视图，六足对称展开" loading="lazy">
+              <img class="media-secondary" src="/portfolio/assets/workstag02.png" alt="独角仙机器人透明内部齿轮与多足机构视图" loading="lazy">
+              <span class="media-badge media-badge-rest">正视总装</span>
+              <span class="media-badge media-badge-hover">内部齿轮传动视图</span>
+            </div>
+            <div class="project-head">
+              <span class="project-num">02</span>
+              <h3 class="project-title"><span>独角仙机器人</span></h3>
+            </div>
+            <div class="project-meta"><span>机器人机构</span><i>/</i><span>结构还原</span></div>
+            <p class="project-desc">依据公开图纸还原双侧减速齿轮箱与对称六足联动机构，通过透明视图核对齿轮啮合与销轴连接。</p>
+            <div class="project-foot">
+              <span class="kw-tag">55 个零件 · 2 处子装配 · 6 张工程图</span>
+              <span class="project-arrow" aria-hidden="true">↗</span>
+            </div>
+          </a>
+
+          <!-- 03 Quadruped Robot -->
+          <a class="project-card" href="/portfolio/project/?project=quadruped" data-work-card data-tags="robot" data-search="四足爬行机器人 机器人机构 腿部 连杆 机构视图 三维建模 15 零件 3 装配">
+            <div class="project-media has-alt">
+              <img class="media-primary" src="/portfolio/assets/workquadruped01.png" alt="四足爬行机器人总装模型俯视图，四腿 X 形展开" loading="lazy">
+              <img class="media-secondary" src="/portfolio/assets/workquadruped02.png" alt="四足爬行机器人轴测腿部连杆视图" loading="lazy">
+              <span class="media-badge media-badge-rest">俯视总装</span>
+              <span class="media-badge media-badge-hover">轴测连杆视图</span>
+            </div>
+            <div class="project-head">
+              <span class="project-num">03</span>
+              <h3 class="project-title"><span>四足爬行机器人</span></h3>
+            </div>
+            <div class="project-meta"><span>机器人机构</span><i>/</i><span>结构还原</span></div>
+            <p class="project-desc">结合俯视总装与轴测机构视图，校核机身主板、四组 X 形腿部连杆层次与关节连接点布置。</p>
+            <div class="project-foot">
+              <span class="kw-tag">15 个零件 · 3 处装配 · 1 张工程图</span>
+              <span class="project-arrow" aria-hidden="true">↗</span>
+            </div>
+          </a>
+
+          <!-- 04 Reference: Worm Reducer -->
+          <a class="project-card" href="/portfolio/project/?project=referenceWormReducer" data-work-card data-tags="gear" data-search="蜗轮减速器 减速器 蜗轮蜗杆 竞赛模型参考 网络收集 第9届 整体 爆炸视图 非原创">
+            <div class="project-media is-offset-ref has-alt">
+              <img class="media-primary" src="/portfolio/assets/reference-models/worm-reducer9-overview.png" alt="蜗轮减速器整体轴测装配视图" loading="lazy">
+              <img class="media-secondary" src="/portfolio/assets/reference-models/worm-reducer9-exploded.png" alt="蜗轮减速器爆炸拆解视图" loading="lazy">
+              <span class="media-badge media-badge-rest">整体装配</span>
+              <span class="media-badge media-badge-hover">爆炸视图拆解</span>
+            </div>
+            <div class="project-head">
+              <span class="project-num">04</span>
+              <h3 class="project-title"><span>蜗轮减速器</span></h3>
+            </div>
+            <div class="project-meta"><span>第 9 届国赛资料目录</span><i>/</i><span>结构参考</span></div>
+            <p class="project-desc">对照整体装配与爆炸拆解视图，观察剖分箱体、传动齿轮、轴承端盖与标准紧固件的空间排布。</p>
+            <div class="project-foot">
+              <span class="kw-tag">整体装配 · 爆炸视图</span>
+              <span class="project-arrow" aria-hidden="true">↗</span>
+            </div>
+          </a>
+
+          <!-- 05 Reference: Vane Pump -->
+          <a class="project-card" href="/portfolio/project/?project=referenceVanePump" data-work-card data-tags="pump" data-search="叶片泵 内部结构 转子 叶片 竞赛模型参考 网络收集 第6届 非原创">
+            <div class="project-media is-offset-ref has-alt">
+              <img class="media-primary" src="/portfolio/assets/reference-models/vane-pump6-cutaway.png" alt="叶片泵模型透明轴测视图，显示泵体内部转子与叶片" loading="lazy">
+              <img class="media-secondary" src="/portfolio/assets/reference-models/vane-pump6-front.png" alt="叶片泵正视透明结构图，显示周向叶片分布" loading="lazy">
+              <span class="media-badge media-badge-rest">透明轴测</span>
+              <span class="media-badge media-badge-hover">正视叶片分布</span>
+            </div>
+            <div class="project-head">
+              <span class="project-num">05</span>
+              <h3 class="project-title"><span>叶片泵内部结构</span></h3>
+            </div>
+            <div class="project-meta"><span>第 6 届国赛资料目录</span><i>/</i><span>结构参考</span></div>
+            <p class="project-desc">透过透明泵壳查看偏心定子腔、转子中心与周向叶片相对位置，辅助理解容积式液压结构。</p>
+            <div class="project-foot">
+              <span class="kw-tag">透明轴测 · 正视图</span>
+              <span class="project-arrow" aria-hidden="true">↗</span>
+            </div>
+          </a>
+        </div>
+
+        <p id="work-empty" class="work-empty" hidden>没有找到匹配的作品，请切换筛选标签或调整搜索关键词。</p>
+      </div>
+    </section>
+
+    <!-- Interactive CAD Studio Promo Band (White Copy + Dark CAD Workbench Preview) -->
+    <section id="studio" class="studio-promo-band" aria-labelledby="studio-title">
+      <div class="wrap">
+        <div class="grid-12 studio-promo-grid">
+          <div class="studio-promo-copy">
+            <p class="studio-promo-kicker">INTERACTIVE CAD STUDIO</p>
+            <h2 id="studio-title">暗室模型工作室。</h2>
+            <p>进入沉浸式暗色工程台查看全部 5 件公开模型的 CAD 蓝图线框与内部结构视图，支持滚轮缩放、拖拽平移、暗室/亮纸灯光切换以及键盘快速切展。</p>
+            <a class="btn btn-outline" href="/portfolio/studio/">进入模型工作室 <span aria-hidden="true">→</span></a>
+          </div>
+
+          <a class="studio-preview-link" href="/portfolio/studio/" aria-label="打开交互式模型工作室">
+            <div class="studio-preview-chrome">
+              <span>CAD WORKBENCH // 05 EXHIBITS</span>
+              <span>DARK DRAFTING MODE</span>
+            </div>
+            <div class="studio-preview-stage">
+              <img src="/portfolio/assets/workstag02.png" alt="独角仙机器人内部齿轮机构蓝图线框预览" loading="lazy">
+              <img src="/portfolio/assets/workquadruped02.png" alt="四足爬行机器人连杆机构蓝图线框预览" loading="lazy">
+            </div>
+            <div class="studio-preview-dock">
+              <span>拖拽平移 · 滚轮缩放 · ← → 切换展品</span>
+              <span>ENTER STUDIO →</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 02: How I Work / Engineering Approach -->
+    <section id="approach" class="section-band" aria-labelledby="approach-title">
+      <div class="wrap">
+        <div class="kw-opener">
+          <div class="kw-opener-left">
+            <span class="kw-index">02</span>
+            <span class="kw-label">设计方法</span>
+          </div>
+          <span class="kw-aside">功能布局 → 三维装配 → 工艺校核</span>
+        </div>
+
+        <div class="section-header-split">
+          <h2 id="approach-title" class="section-h2">把工程语言<br>落到结构与细节。</h2>
+          <p class="section-lead">先厘清功能动作与空间布局，再在三维装配和工程图中消除干涉，最终结合加工工艺与现场维护可达性闭环校验。</p>
+        </div>
+
+        <div class="approach-visuals">
+          <figure class="approach-figure">
+            <a class="approach-photo" href="/portfolio/project/?project=quadruped">
+              <img src="/portfolio/assets/workquadruped02.png" alt="四足爬行机器人腿部连杆与机身结构视图" loading="lazy">
+            </a>
+            <figcaption><span class="kw-tag">LAYOUT &amp; KINEMATICS</span></figcaption>
+          </figure>
+          <figure class="approach-figure">
+            <a class="approach-photo" href="/portfolio/project/?project=stag">
+              <img src="/portfolio/assets/workstag02.png" alt="独角仙机器人齿轮传动和多足机构视图" loading="lazy">
+            </a>
+            <figcaption><span class="kw-tag">CAD &amp; ASSEMBLY</span></figcaption>
+          </figure>
+          <figure class="approach-figure">
+            <a class="approach-photo" href="/portfolio/project/?project=pump">
+              <img src="/portfolio/assets/workpump.png" alt="泵体结构模型轴测装配视图" loading="lazy">
+            </a>
+            <figcaption><span class="kw-tag">DRAFTING &amp; FITS</span></figcaption>
+          </figure>
+        </div>
+
+        <div class="approach-steps">
+          <article class="approach-step">
+            <span class="approach-num">01</span>
+            <h3>明确功能与空间布局</h3>
+            <p>从工况流程与动作节拍出发，先拆解各执行机构的功能边界，梳理机身、支座与连接点之间的空间关系。</p>
+            <span class="approach-tools">机械原理 · 机构简图 · 空间排布</span>
+            <a class="text-underline" href="/portfolio/project/?project=quadruped">查看四足机器人案例 →</a>
+          </article>
+          <article class="approach-step">
+            <span class="approach-num">02</span>
+            <h3>建模、子装配与出图</h3>
+            <p>按子装配组织复杂机构，在三维环境中核对齿轮啮合、连杆层叠与紧固件可达性，并输出规范零件图与 BOM。</p>
+            <span class="approach-tools">SolidWorks · 子装配管理 · AutoCAD</span>
+            <a class="text-underline" href="/portfolio/project/?project=stag">查看独角仙机器人案例 →</a>
+          </article>
+          <article class="approach-step">
+            <span class="approach-num">03</span>
+            <h3>对照工艺与现场闭环校核</h3>
+            <p>结合二维读图基准、公差配合与产线维护可达性核查装配干涉，让结构方案真正经得起加工与装调检验。</p>
+            <span class="approach-tools">公差配合 · 外购件选型 · 现场调试</span>
+            <a class="text-underline" href="/portfolio/project/?project=pump">查看泵体结构案例 →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-foot">
+    <div class="foot-inner">
+      <span><strong>机械工程作品集</strong> · 公开演示版</span>
+      <a class="foot-backtop" href="#top">回到顶部 ↑</a>
+    </div>
+  </footer>
+</body>
+</html>

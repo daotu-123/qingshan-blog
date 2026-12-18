@@ -1,0 +1,63 @@
+---
+import { Icon } from "astro-icon/components";
+---
+
+<nav class="featured-work card-base mb-4" aria-label="作品与工具">
+	<a href="/portfolio/" target="_blank" rel="noopener" data-no-swup>
+		<Icon name="material-symbols:precision-manufacturing-outline" />
+		<span><strong>机械作品集</strong><small>公开演示 · 5 个模型</small></span>
+		<Icon name="material-symbols:arrow-outward" />
+	</a>
+	<a href="/learning-hub/">
+		<Icon name="material-symbols:menu-book-outline" />
+		<span><strong>学习中枢</strong><small>Windows 安装指南</small></span>
+		<Icon name="material-symbols:download" />
+	</a>
+</nav>
+
+<style>
+	.featured-work {
+		display: grid;
+		grid-template-columns: 1fr 1fr;
+		padding: 0.5rem;
+		background: linear-gradient(110deg, var(--card-bg), var(--btn-regular-bg));
+	}
+	a {
+		display: flex;
+		align-items: center;
+		padding: 0.75rem 1rem;
+		gap: 0.8rem;
+		color: var(--deep-text);
+		border-radius: 0.75rem;
+	}
+	a:hover, a:focus-visible {
+		background: var(--btn-regular-bg-hover);
+	}
+	a:focus-visible {
+		outline: 2px solid var(--primary);
+	}
+	small {
+		display: block;
+		font-size: 0.85rem;
+		color: var(--content-meta);
+	}
+	svg {
+		color: var(--btn-content);
+		font-size: 2rem;
+		flex-shrink: 0;
+	}
+	svg:last-child {
+		margin-left: auto;
+		font-size: 1.3rem;
+	}
+	@media (max-width: 640px) {
+		a { padding: 0.5rem; gap: 0.4rem; }
+		svg { font-size: 1.35rem; }
+		svg:last-child { display: none; }
+		small { font-size: 0.78rem; }
+	}
+	@media (max-width: 360px) {
+		.featured-work { grid-template-columns: 1fr; }
+		svg:last-child { display: block; }
+	}
+</style>

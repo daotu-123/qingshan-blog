@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN" class="studio-html">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0C221B">
+  <meta name="description" content="暗色 CAD 工程台：交互式浏览、缩放与检查机械工程作品集全部模型视图。">
+  <title>模型工作室 · 机械工程作品集</title>
+  <link rel="icon" href="/favicon/qingshan.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/portfolio/styles.css?v=qingshan-1">
+  <script is:inline src="/portfolio/script.js" defer></script>
+  <script is:inline src="/portfolio/project-data.js" defer></script>
+  <script is:inline src="/portfolio/studio.js" defer></script>
+</head>
+<body class="studio-page">
+  <a class="skip-link" href="#studio-viewport">跳到模型画布</a>
+
+  <!-- Top-Left Identity Badge -->
+  <a class="exp-brand" href="/portfolio/#top" aria-label="返回作品集首页">
+    <span class="exp-brand-mark" aria-hidden="true">机</span>
+    <span class="exp-brand-text">
+      <strong>机械工程作品集</strong>
+      <span>INTERACTIVE CAD STUDIO</span>
+    </span>
+  </a>
+
+  <!-- Top-Right CAD Lighting & Zoom Controls -->
+  <div class="exp-controls" role="toolbar" aria-label="视图与灯光控制">
+    <button id="toggle-lights" class="exp-btn" type="button" aria-pressed="false" title="切换暗室蓝图 / 亮纸模式">☾ 暗室蓝图</button>
+    <button id="toggle-grid" class="exp-btn" type="button" aria-pressed="true" title="开关工程坐标网格">网格</button>
+    <button id="zoom-out" class="exp-btn" type="button" aria-label="缩小">−</button>
+    <span id="zoom-readout" class="exp-zoom-readout" aria-live="polite">100%</span>
+    <button id="zoom-in" class="exp-btn" type="button" aria-label="放大">+</button>
+    <a class="exp-exit" href="/portfolio/#projects">作品集 →</a>
+  </div>
+
+  <!-- Interactive Full-Viewport CAD Canvas -->
+  <main id="studio-viewport" class="studio-viewport has-grid" aria-label="交互式模型查看画布">
+    <div class="studio-stage">
+      <div id="studio-canvas-item" class="studio-canvas-item is-cad">
+        <img id="studio-stage-img" src="/portfolio/assets/workstag02.png" alt="当前展品视图">
+      </div>
+    </div>
+  </main>
+
+  <!-- Floating Glassmorphic Exhibit Spec HUD -->
+  <aside class="exp-hud" aria-label="当前展品信息">
+    <p id="hud-kicker" class="exp-hud-kicker">EXHIBIT 01 / 05</p>
+    <h1 id="hud-title" class="exp-hud-title">独角仙机器人</h1>
+    <p id="hud-meta" class="exp-hud-meta">载入中…</p>
+    <div id="hud-views" class="exp-hud-views" role="group" aria-label="切换当前展品视角"></div>
+    <div class="exp-hud-actions">
+      <a id="hud-link" class="exp-hud-link" href="/portfolio/project/?project=stag">打开完整项目详情 →</a>
+    </div>
+  </aside>
+
+  <!-- Quick All-Exhibits Shelf Drawer -->
+  <section id="studio-shelf" class="exp-shelf" aria-label="全部展品缩略图" hidden></section>
+
+  <!-- Bottom-Center Navigation Dock -->
+  <div class="exp-dock-wrap">
+    <div class="exp-hint">拖拽平移 · 滚轮 / 双击缩放 · ← → 切换展品</div>
+    <div class="exp-dock" role="toolbar" aria-label="展品切换栏">
+      <button id="prev-exhibit" class="exp-btn" type="button" aria-label="上一件展品">←</button>
+      <label class="visually-hidden" for="exhibit-select">选择展品</label>
+      <select id="exhibit-select" class="exp-select"></select>
+      <button id="next-exhibit" class="exp-btn" type="button" aria-label="下一件展品">→</button>
+      <button id="reset-view" class="exp-btn" type="button" title="重置缩放与位置 (R)">重置 ↺</button>
+      <button id="toggle-shelf" class="exp-btn" type="button" aria-pressed="false" title="查看全部展品展架">展架</button>
+    </div>
+  </div>
+</body>
+</html>

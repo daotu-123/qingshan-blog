@@ -15,13 +15,31 @@ const getDynamicNavBarConfig = (): NavBarConfig => {
 		LinkPresets.Archive,
 		LinkPresets.Categories,
 		LinkPresets.Tags,
-		LinkPresets.About,
 		{
-			name: "GitHub",
-			url: "https://github.com/daotu-123",
-			external: true,
-			icon: "fa7-brands:github",
+			name: "作品与工具",
+			url: "#",
+			icon: "material-symbols:layers",
+			children: [
+				{
+					name: "机械作品集",
+					url: "/portfolio/",
+					icon: "material-symbols:folder-open-rounded",
+					external: true,
+				},
+				{
+					name: "学习中枢安装",
+					url: "/learning-hub/",
+					icon: "material-symbols:download",
+				},
+				{
+					name: "GitHub",
+					url: "https://github.com/daotu-123",
+					external: true,
+					icon: "fa7-brands:github",
+				},
+			],
 		},
+		LinkPresets.About,
 	];
 
 	return { links } as NavBarConfig;

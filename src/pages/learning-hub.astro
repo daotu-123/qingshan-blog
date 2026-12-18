@@ -1,0 +1,17 @@
+---
+import { getEntry, render } from "astro:content";
+import Markdown from "@/components/common/Markdown.astro";
+import MainGridLayout from "@/layouts/MainGridLayout.astro";
+
+const guide = await getEntry("spec", "learning-hub");
+if (!guide) throw new Error("Learning Hub guide missing");
+const { Content } = await render(guide);
+---
+
+<MainGridLayout title="学习中枢" description="在 Windows 上安装学习中枢，用浏览器管理每日任务、复习和专注记录。">
+	<article class="card-base px-5 py-6 md:px-9">
+		<Markdown class="mt-2">
+			<Content />
+		</Markdown>
+	</article>
+</MainGridLayout>
