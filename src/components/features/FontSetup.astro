@@ -8,15 +8,19 @@
  *
  * 字体的 fallback 由各字体定义中的 fallbacks 字段控制（Astro Font API 处理），
  */
-import { Font } from "astro:assets";
-import { fontConfig } from "@/config";
+import { type CssVariable, Font } from "astro:assets";
+import { fontConfig, fontsList } from "@/config";
 import { collectUsedFontCssVars } from "@/utils/fontHelper";
 
 // 使用共享的工具函数收集所有需要加载的 CSS 变量名（selected + 各区域字体，去重）
 // enable=false 时返回空集，不会加载任何字体
-const allCssVars = fontConfig.enable
+const used = fontConfig.enable
 	? collectUsedFontCssVars(fontConfig)
 	: new Set<string>();
+// 与 astro.config.mjs 的注册条件保持一致，未启用字体时不渲染 Font。
+const registered = fontsList
+	.map((font) => font.cssVariable)
+	.filter((name): name is CssVariable => used.has(name));
 
 // 统一解析 selected 为数组（用于后续 body font-family 和 preload 判断）
 const selectedIds: string[] =
@@ -61,9 +65,9 @@ const codeFontFamily = codeFontVar
 ---
 
 <!-- Astro Font API: 自动下载、缓存并生成优化的 @font-face -->
-{Array.from(allCssVars).map((cssVar) => (
+{registered.map((cssVar) => (
   <Font
-    cssVariable={cssVar as any}
+    cssVariable={cssVar}
     preload={selectedFontVars.includes(cssVar)}
   />
 ))}

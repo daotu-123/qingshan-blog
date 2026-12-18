@@ -4,7 +4,7 @@ published: 2026-12-12
 description: 这是我的第一篇博客文章，博客正式上线了。
 tags: [随笔]
 category: 随笔杂记
-image: /assets/images/cover-hello.svg
+image: /assets/images/qingshan-pavilion.webp
 slug: hello-world
 ---
 

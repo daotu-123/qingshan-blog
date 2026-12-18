@@ -1,7 +1,7 @@
 ---
 import { Icon } from "astro-icon/components";
 import TypewriterText from "@/components/features/TypewriterText.astro";
-import { backgroundWallpaper } from "@/config";
+import { backgroundWallpaper, profileConfig } from "@/config";
 import { encodeMailto, MAILTO_ONCLICK_SCRIPT } from "@/utils/email-utils";
 
 interface Props {
@@ -19,12 +19,12 @@ const homeTextLinksEnable = homeText?.linksEnable !== false;
         <div class="w-4/5 lg:w-3/4 text-center mb-0">
             <div class="flex flex-col">
                 {homeText.title && (
-                    <div class="banner-title font-bold text-white mb-2 lg:mb-4 leading-tight" style={{ '--banner-title-size': homeText.titleSize || "3rem" }}>
-                        {homeText.title}
+                    <div class="banner-title font-bold mb-2 lg:mb-4 leading-tight" style={{ '--banner-title-size': homeText.titleSize || "3rem" }}>
+                        {homeText.title}<span class="banner-seal" aria-hidden="true">{profileConfig.name}</span>
                     </div>
                 )}
                 {homeText.subtitle && (
-                    <div id="banner-subtitle" class="banner-subtitle text-white/90 leading-snug" style={{ fontSize: homeText.subtitleSize || "1.5rem" }} data-subtitles={JSON.stringify(homeText.subtitle)}>
+                    <div id="banner-subtitle" class="banner-subtitle leading-snug" style={{ '--subtitle-size': homeText.subtitleSize || "1.5rem" }} data-subtitles={JSON.stringify(homeText.subtitle)}>
                         {homeText.typewriter?.enable ? (
                             <TypewriterText
                                 text={homeText.subtitle}
@@ -56,7 +56,6 @@ const homeTextLinksEnable = homeText?.linksEnable !== false;
                                     target={!isMailto && isExternal ? "_blank" : undefined}
                                     rel={!isMailto && isExternal ? "noopener" : undefined}
                                     class={link.showName ? "banner-link banner-link-text" : "banner-link"}
-                                    style="color: #fff"
                                     onclick={isMailto ? MAILTO_ONCLICK_SCRIPT : undefined}
                                 >
                                     {/* 内联 fill: currentColor，避免 CSS 加载前 SVG 默认黑色图标闪现 */}

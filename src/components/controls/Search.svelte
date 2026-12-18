@@ -93,13 +93,13 @@ const handleResultClick = (event: Event, url: string): void => {
 
 // --- Core Search Logic ---
 const search = async (keyword: string, isDesktop: boolean): Promise<void> => {
+	if (!initialized) return;
 	if (!keyword) {
 		cancelPendingSearch();
 		setPanelVisibility(false, isDesktop);
 		result = [];
 		return;
 	}
-	if (!initialized) return;
 
 	clearTimeout(debounceTimer);
 	const requestId = ++searchRequestId;
@@ -173,13 +173,10 @@ onMount(() => {
 	};
 });
 
-// --- Reactive Statements ---
-$: if (initialized && (keywordDesktop || keywordDesktop === "")) {
-	search(keywordDesktop, true);
-}
-$: if (initialized && (keywordMobile || keywordMobile === "")) {
-	search(keywordMobile, false);
-}
+// 只响应各自输入框的值。Pagefind 就绪时由 initializePagefind
+// 重放非空查询，避免隐藏输入框的空值取消另一个输入框的首次搜索。
+$: search(keywordDesktop, true);
+$: search(keywordMobile, false);
 </script>
 
 <!-- search bar for desktop view -->

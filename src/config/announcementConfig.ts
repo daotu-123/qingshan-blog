@@ -5,7 +5,7 @@ export const announcementConfig: AnnouncementConfig = {
 	title: "",
 
 	// 公告内容
-	content: "欢迎来到青山札记，这里记录机械工程与 AI 工具的折腾笔记。",
+	content: "从折腾免费云服务器到用 Markdown 写博客，青山札记是怎么上线的？",
 
 	// 是否允许用户关闭公告
 	closable: true,
@@ -14,9 +14,9 @@ export const announcementConfig: AnnouncementConfig = {
 		// 启用链接
 		enable: true,
 		// 链接文本
-		text: "了解更多",
+		text: "读建站手记",
 		// 链接 URL
-		url: "/about/",
+		url: "/posts/blog-launch-story/",
 		// 内部链接
 		external: false,
 	},

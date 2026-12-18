@@ -11,11 +11,16 @@
 - **项目记录**：开源工具与个人实践复盘
 - **随笔杂记**：技术之外的思考与生活观察
 
+## 从这里开始
+
+- [博客上线了：从抢免费服务器到静态托管](/posts/blog-launch-story/) 记录了我为什么放弃自建服务器，最后选了静态托管。
+- [你好，世界](/posts/hello-world/) 是开站时写下的几句话。
+
 ## 关于本站
 
-本站使用 [Astro](https://astro.build) 框架构建，采用 [Firefly](https://github.com/CuteLeaf/Firefly) 主题，托管在 Cloudflare Pages 上。无需服务器，无需备案，零成本运行。
+我用 Markdown 写文章，推送到 GitHub 后，GitHub Actions 会用 [Astro](https://astro.build) 和 [Firefly](https://github.com/CuteLeaf/Firefly) 主题生成页面，自动发布到 Cloudflare Pages。
 
-欢迎通过 [GitHub](https://github.com/daotu-123) 交流。
+可以按时间[浏览归档](/archive/)，也可以[用 RSS 订阅更新](/rss/)。欢迎通过 [GitHub](https://github.com/daotu-123) 交流。
 
 ---
 

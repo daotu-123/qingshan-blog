@@ -4,7 +4,7 @@ published: 2026-12-12
 description: 折腾了两天免费云服务器，最后发现个人博客根本不需要服务器。这篇记录一下这个博客是怎么上线的。
 tags: [随笔, 建站]
 category: 随笔杂记
-image: /assets/images/cover-launch.svg
+image: /assets/images/qingshan-sail.webp
 slug: blog-launch-story
 ---
 

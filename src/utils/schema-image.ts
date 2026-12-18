@@ -179,12 +179,9 @@ async function computeSiteLogo(): Promise<{
 } | null> {
 	const logo = siteConfig.navbar?.logo;
 	if (logo) {
-		if (logo.type === "url") return { url: logo.value };
-		if (logo.type === "image") {
-			const info = await getLocalImageInfo(logo.value, "", siteConfig.site_url);
-			return info
-				? { url: info.url, width: info.width, height: info.height }
-				: null;
+		if (logo.type === "url" || logo.type === "image") {
+			const info = await toAbsoluteImageInfo(logo.value, "", siteConfig.site_url);
+			if (info) return info;
 		}
 		// icon 类型无图片 URL → 落到 favicon 兜底
 	}
