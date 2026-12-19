@@ -81,15 +81,15 @@ export const backgroundWallpaper: BackgroundWallpaperConfig = {
 			// 图标支持 Iconify 格式：fa7-brands:github、fa7-solid:envelope、mdi:rss 等
 			links: [
 				{
-					name: "文章归档",
-					icon: "material-symbols:archive",
-					url: "/archive/",
+					name: "机械作品集",
+					icon: "material-symbols:precision-manufacturing-outline",
+					url: "/portfolio/",
 					showName: true,
 				},
 				{
-					name: "订阅 RSS",
-					icon: "fa7-solid:rss",
-					url: "/rss/",
+					name: "学习中枢",
+					icon: "material-symbols:menu-book-outline",
+					url: "/learning-hub/",
 					showName: true,
 				},
 			],

@@ -12,7 +12,7 @@ export const profileConfig: ProfileConfig = {
 	name: "青山",
 
 	// 个人签名
-	bio: "机械工程 × AI 工具折腾记录，也写写日常观察与踩坑笔记。",
+	bio: "机械设计、AI 工具与毕业设计实践记录。",
 
 	// 链接配置
 	// 已经预装的图标集：fa7-brands，fa7-regular，fa7-solid，material-symbols，simple-icons
