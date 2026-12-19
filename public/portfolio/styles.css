@@ -1154,6 +1154,79 @@ button {
   font-size: 14px;
 }
 
+/* Reusable project download area */
+.download-grid {
+  display: grid;
+  gap: 14px;
+}
+
+.download-card {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 18px;
+  padding: clamp(18px, 2.6vw, 28px);
+  border: 1px solid var(--hair);
+  background: linear-gradient(110deg, rgba(246, 241, 220, 0.8), rgba(217, 237, 197, 0.3));
+}
+
+.download-card-icon {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: var(--forest-deep);
+  color: var(--lime);
+  font-family: var(--mono);
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.download-card-copy h2 {
+  margin: 2px 0 6px;
+  font-family: var(--display);
+  font-size: clamp(20px, 2.5vw, 28px);
+  line-height: 1.25;
+  color: var(--ink);
+}
+
+.download-card-copy p {
+  max-width: 62ch;
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+.download-card-copy .download-card-status {
+  color: var(--accent);
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.download-card-copy small {
+  display: block;
+  margin-top: 9px;
+  color: var(--quiet);
+  font-family: var(--mono);
+  font-size: 11px;
+}
+
+.download-card-action {
+  color: var(--forest-deep);
+  border-color: rgba(27, 67, 50, 0.35);
+  white-space: nowrap;
+}
+
+.download-card-action:hover {
+  color: var(--lime);
+  background: var(--forest-deep);
+  border-color: var(--forest-deep);
+}
+
 /* ==========================================================================
    Homepage — 12-column layout
    ========================================================================== */
@@ -2706,6 +2779,15 @@ body.studio-page.is-lit .studio-canvas-item.is-photo img {
     grid-row: auto;
     grid-template-rows: auto;
     padding-bottom: 36px;
+  }
+
+  .download-card {
+    grid-template-columns: auto minmax(0, 1fr);
+  }
+
+  .download-card-action {
+    grid-column: 1 / -1;
+    justify-self: start;
   }
 
   .grid-12 {

@@ -36,6 +36,7 @@
   if (project.evidence?.length) chapters.push({ id: 'evidence', num: 'EV', label: '工程核查' });
   if (project.gallery?.length) chapters.push({ id: 'archive', num: 'IMG', label: '作品视图' });
   if (project.drawings?.length) chapters.push({ id: 'drawings', num: 'DWG', label: '工程图' });
+  chapters.push({ id: 'downloads', num: 'DL', label: '文件下载' });
   chapters.push({ id: 'record', num: 'REC', label: '技术记录' });
 
   if (chapterNav) {
@@ -154,6 +155,37 @@
       </section>`
     : '';
 
+  // Render a reusable download area. Add project-specific files to project.downloads later.
+  const downloads = project.downloads?.length
+    ? project.downloads
+    : [{
+        title: '公开作品集样板包',
+        description: '包含代表模型预览图和项目说明，适合了解作品集的展示结构。当前不含原始 CAD 源文件。',
+        meta: 'ZIP · 970 KB · 图片 + 说明',
+        href: '/portfolio/downloads/qingshan-mechanical-sample-pack.zip',
+        status: '公开样板'
+      }];
+  const downloadsHtml = `<section class="case-chapter downloads-chapter" id="downloads">
+    <div class="wrap">
+      <div class="kw-opener">
+        <div class="kw-opener-left"><span class="kw-index">DL</span><span class="kw-label">文件下载</span></div>
+        <span class="kw-aside">公开资料与样板</span>
+      </div>
+      <div class="download-grid">
+        ${downloads.map(file => `<article class="download-card">
+          <div class="download-card-icon" aria-hidden="true">↓</div>
+          <div class="download-card-copy">
+            <p class="download-card-status">${escapeHtml(file.status || '公开文件')}</p>
+            <h2>${escapeHtml(file.title || '文件下载')}</h2>
+            <p>${escapeHtml(file.description || '')}</p>
+            <small>${escapeHtml(file.meta || '')}</small>
+          </div>
+          <a class="btn btn-outline download-card-action" href="${escapeHtml(file.href || '#')}" download>下载文件 <span aria-hidden="true">↓</span></a>
+        </article>`).join('')}
+      </div>
+    </div>
+  </section>`;
+
   // Render technical record accordions + sidebar
   const toolsHtml = (project.tools || []).map(t => `<span>${escapeHtml(t)}</span>`).join('');
   const accordionsHtml = (project.records || []).map((rec, i) => `<details${i === 0 ? ' open' : ''}>
@@ -245,6 +277,7 @@
     ${evidenceHtml}
     ${galleryHtml}
     ${drawingsHtml}
+    ${downloadsHtml}
     ${recordHtml}
     ${nextBandHtml}
   `;
