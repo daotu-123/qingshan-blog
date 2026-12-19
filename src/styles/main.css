@@ -236,14 +236,14 @@ html {
         /* 青山札记卡片背景：千里江山图冬至图 + 半透明遮罩保阅读 */
         background-image:
             linear-gradient(rgb(255 255 255 / 0.86), rgb(255 255 255 / 0.8)),
-            url("/assets/images/qingshan-winter.webp");
+            url("/assets/images/qingshan-winter-card.webp");
         background-size: cover;
         background-position: center;
     }
     :root.dark .card-base {
         background-image:
             linear-gradient(rgb(16 26 22 / 0.88), rgb(16 26 22 / 0.84)),
-            url("/assets/images/qingshan-winter.webp");
+            url("/assets/images/qingshan-winter-card.webp");
     }
     .card-base-transparent {
         @apply rounded-(--radius-large) overflow-hidden bg-(--card-bg-transparent) transition-colors duration-150;
