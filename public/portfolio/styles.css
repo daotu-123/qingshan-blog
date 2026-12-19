@@ -1093,6 +1093,28 @@ button {
   color: var(--hair);
 }
 
+.project-status {
+  display: inline-flex;
+  align-items: center;
+  min-height: 20px;
+  padding: 1px 7px;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  font-size: 11px;
+  line-height: 1.25;
+  letter-spacing: 0.02em;
+}
+
+.project-status.is-complete {
+  color: #2f6f4e;
+  background: rgba(217, 237, 197, 0.35);
+}
+
+.project-status.is-reference {
+  color: #8c6b38;
+  background: rgba(246, 226, 177, 0.32);
+}
+
 .project-desc {
   padding-left: 40px;
   margin: 0 0 16px;
@@ -2828,6 +2850,14 @@ body.studio-page.is-lit .studio-canvas-item.is-photo img {
   font-weight: 700;
 }
 .sample-download-note strong { font-weight: 700; }
+.sample-download-note small {
+  display: block;
+  margin-top: 0.2rem;
+  color: rgba(27, 67, 50, 0.68);
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.02em;
+}
 .sample-download-note a {
   margin-left: auto;
   flex: 0 0 auto;
@@ -2839,4 +2869,5 @@ body.studio-page.is-lit .studio-canvas-item.is-photo img {
 @media (max-width: 640px) {
   .sample-download-note { align-items: flex-start; flex-wrap: wrap; }
   .sample-download-note a { margin-left: 2.55rem; }
+  .hero-actions .btn:last-child { flex-basis: 100%; }
 }
